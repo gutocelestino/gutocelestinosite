@@ -13,20 +13,13 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:Arial,Helvetica,sans-serif}
 .site{width:90%;max-width:900px;margin:auto;position:relative;overflow:hidden;background:var(--bg)}
 .grid{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden}
-.grid:before{content:"";position:absolute;inset:0;background:
-linear-gradient(to right,transparent calc(76% - .5px),rgba(255,255,255,.16) calc(76% - .5px),rgba(255,255,255,.16) calc(76% + .5px),transparent calc(76% + .5px)),
-linear-gradient(to bottom,transparent calc(19% - .5px),rgba(255,255,255,.13) calc(19% - .5px),rgba(255,255,255,.13) calc(19% + .5px),transparent calc(19% + .5px)),
-linear-gradient(to bottom,transparent calc(43% - .5px),rgba(255,255,255,.13) calc(43% - .5px),rgba(255,255,255,.13) calc(43% + .5px),transparent calc(43% + .5px)),
-linear-gradient(to bottom,transparent calc(72% - .5px),rgba(255,255,255,.16) calc(72% - .5px),rgba(255,255,255,.16) calc(72% + .5px),transparent calc(72% + .5px))}
-.grid:after{content:"";position:absolute;inset:0;background:
-linear-gradient(to right,transparent 53%,rgba(255,255,255,.78) 53%,rgba(255,255,255,.78) calc(53% + 1px),transparent calc(53% + 1px)) ,
-linear-gradient(to right,transparent 53%,rgba(255,255,255,.78) 53%,rgba(255,255,255,.78) calc(53% + 1px),transparent calc(53% + 1px)),
-linear-gradient(to bottom,transparent 12%,rgba(255,255,255,.78) 12%,rgba(255,255,255,.78) calc(12% + 1px),transparent calc(12% + 1px)),
-linear-gradient(to bottom,transparent 43%,rgba(255,255,255,.78) 43%,rgba(255,255,255,.78) calc(43% + 1px),transparent calc(43% + 1px)),
-linear-gradient(to right,transparent 15%,rgba(255,255,255,.78) 15%,rgba(255,255,255,.78) calc(15% + 1px),transparent calc(15% + 1px)),
-linear-gradient(to bottom,transparent 28%,rgba(255,255,255,.78) 28%,rgba(255,255,255,.78) calc(28% + 1px),transparent calc(28% + 1px)),
-linear-gradient(to bottom,transparent 72%,rgba(255,255,255,.78) 72%,rgba(255,255,255,.78) calc(72% + 1px),transparent calc(72% + 1px));
-opacity:.9}
+.geom{position:absolute;display:block;border:1px solid rgba(241,240,237,.72)}
+.geom-v{left:53.5%;top:0;bottom:0;border-left:1px solid rgba(241,240,237,.55);border-top:0;border-right:0;border-bottom:0}
+.geom-top{left:53.5%;top:12.4%;width:46.5%;height:16.5%;border-left:1px solid rgba(241,240,237,.72);border-bottom:0}
+.geom-left{left:15%;top:35.5%;width:38.5%;height:27%;border-right:0;border-bottom:0}
+.geom-mid{left:15%;right:0;top:43%;height:0;border-width:1px 0 0}
+.geom-bottom{left:15%;right:0;top:72%;height:0;border-width:1px 0 0}
+.geom-foot{left:76%;top:72%;bottom:0;border-width:0 0 0 1px}
 header{height:84px;position:absolute;z-index:3;top:0;left:0;right:0;display:flex;align-items:center;justify-content:center;padding:0 28px}
 .brand{font-family:Georgia,serif;font-size:clamp(26px,5vw,42px);letter-spacing:-2px;color:#fff}
 .menu{position:absolute;right:28px;top:28px;width:28px;height:24px;border:0;background:none;display:flex;flex-direction:column;justify-content:space-between;padding:2px;cursor:pointer}
@@ -41,12 +34,12 @@ header{height:84px;position:absolute;z-index:3;top:0;left:0;right:0;display:flex
 .social{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .social a{height:70px;display:flex;align-items:center;justify-content:center;color:var(--fg);text-decoration:none}
 .social a+a{border-left:1px solid var(--line)}
-.social a:hover,.social a:focus-visible{background:var(--paper);color:var(--ink);outline:none;transition:background .18s,color .18s}
+.social a:hover,.social a:focus-visible,.social a.is-touch-hover{background:var(--paper);color:var(--ink);outline:none;transition:background .18s,color .18s}
 .social svg{width:30px;height:30px;stroke:currentColor;fill:none;stroke-width:2}
 .section{position:relative;z-index:1;padding-top:0}
 .section-title{height:66px;display:flex;align-items:center;padding:0 6%;font-size:clamp(11px,2.5vw,14px);font-weight:400;color:#a5a5a5;letter-spacing:-.5px;border-bottom:1px solid var(--line)}
 .link{min-height:64px;display:grid;grid-template-columns:44px 1fr 32px;align-items:center;padding:10px 6%;border-bottom:1px solid rgba(241,240,237,.72);color:var(--fg);text-decoration:none;font-size:clamp(14px,3.2vw,20px);line-height:1.12;font-weight:500;transition:background .2s,color .2s}
-.link:hover,.link:focus-visible{background:var(--paper);color:var(--ink);outline:none}
+.link:hover,.link:focus-visible,.link.is-touch-hover{background:var(--paper);color:var(--ink);outline:none}
 .link .ico svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .arrow{justify-self:end;font-size:24px;font-weight:300;line-height:1}
 footer{position:relative;z-index:1;padding:70px 6% 50px;color:#999;font-size:clamp(13px,3vw,20px);text-transform:uppercase;letter-spacing:.3px}
@@ -56,7 +49,7 @@ footer{position:relative;z-index:1;padding:70px 6% 50px;color:#999;font-size:cla
 </head>
 <body>
 <main class="site">
-<div class="grid" aria-hidden="true"></div>
+<div class="grid" aria-hidden="true"><i class="geom geom-v"></i><i class="geom geom-top"></i><i class="geom geom-left"></i><i class="geom geom-mid"></i><i class="geom geom-bottom"></i><i class="geom geom-foot"></i></div>
 <header><div class="brand">GUTO</div><button class="menu" aria-label="Abrir menu" onclick="document.getElementById('links').scrollIntoView({behavior:'smooth'})"><span></span><span></span><span></span></button></header>
 <section class="hero-photo" aria-label="Imagem de apresentação"><div class="hero-note">GUTO CELESTINO · VISAGISMO MASCULINO</div></section>
 <section class="intro">
@@ -76,5 +69,16 @@ footer{position:relative;z-index:1;padding:70px 6% 50px;color:#999;font-size:cla
 </div>
 <footer>GUTO CELESTINO · SÃO BERNARDO DO CAMPO, SP</footer>
 </main>
+<script>
+(() => {
+  const targets = document.querySelectorAll('.link, .social a');
+  targets.forEach((el) => {
+    el.addEventListener('touchstart', () => el.classList.add('is-touch-hover'), {passive:true});
+    const clear = () => el.classList.remove('is-touch-hover');
+    el.addEventListener('touchend', clear, {passive:true});
+    el.addEventListener('touchcancel', clear, {passive:true});
+  });
+})();
+</script>
 </body>
 </html>
