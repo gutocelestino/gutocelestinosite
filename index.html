@@ -22,7 +22,7 @@ header{height:84px;position:absolute;z-index:3;top:0;left:0;right:0;display:flex
 .portrait{display:none}
 .name{position:relative;font-size:clamp(13px,3vw,17px);color:#f1f0ed;margin:0 0 6px;font-weight:500;letter-spacing:.8px;text-shadow:0 2px 12px rgba(0,0,0,.7)}
 .headline{position:relative;font-size:clamp(42px,9vw,72px);line-height:.91;letter-spacing:-2.8px;font-weight:700;margin:0 auto;max-width:680px;text-shadow:0 2px 18px rgba(0,0,0,.75)}
-.headline .visagista{display:inline-block;font-size:.84em;letter-spacing:-2.2px}\n.name,.headline{transform:translateY(-85px)}
+.headline .visagista{display:inline-block;font-size:.84em;letter-spacing:-2.2px}\n.title-block{position:relative;transform:translateY(-85px);display:flex;flex-direction:column;align-items:center}
 .social{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .social a{height:70px;display:flex;align-items:center;justify-content:center;color:var(--fg);text-decoration:none}
 .social a+a{border-left:1px solid var(--line)}
@@ -44,8 +44,10 @@ footer{position:relative;z-index:1;padding:70px 6% 50px;color:#999;font-size:cla
 
 <header><div class="brand">GUTO</div><button class="menu" aria-label="Abrir menu" onclick="document.getElementById('links').scrollIntoView({behavior:'smooth'})"><span></span><span></span><span></span></button></header>
 <section class="intro">
+<div class="title-block">
 <p class="name">GUTO CELESTINO</p>
 <h1 class="headline">BARBEIRO<br><span class="visagista">VISAGISTA</span></h1>
+</div>
 </section>
 <nav class="social" aria-label="Redes sociais">
 <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/></svg></a>
