@@ -12,14 +12,14 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:Arial,Helvetica,sans-serif}
 .site{width:90%;max-width:900px;margin:auto;position:relative;overflow:hidden;background:var(--bg)}
-.grid{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden}
-.geom{position:absolute;display:block;border:1px solid rgba(241,240,237,.72)}
-.geom-v{left:53.5%;top:0;bottom:0;border-left:1px solid rgba(241,240,237,.55);border-top:0;border-right:0;border-bottom:0}
-.geom-top{left:53.5%;top:12.4%;width:46.5%;height:16.5%;border-left:1px solid rgba(241,240,237,.72);border-bottom:0}
-.geom-left{left:15%;top:35.5%;width:38.5%;height:27%;border-right:0;border-bottom:0}
-.geom-mid{left:15%;right:0;top:43%;height:0;border-width:1px 0 0}
-.geom-bottom{left:15%;right:0;top:72%;height:0;border-width:1px 0 0}
-.geom-foot{left:76%;top:72%;bottom:0;border-width:0 0 0 1px}
+.grid{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden;opacity:.42}
+.geom{position:absolute;display:block;border:1px solid rgba(241,240,237,.22)}
+.geom-v{left:76%;top:0;bottom:0;border-left:1px solid rgba(241,240,237,.16);border-top:0;border-right:0;border-bottom:0}
+.geom-top{left:53.5%;top:13%;width:46.5%;height:15%;border-color:rgba(241,240,237,.18);border-bottom:0}
+.geom-left{left:15%;top:37%;width:38.5%;height:24%;border-color:rgba(241,240,237,.18);border-right:0;border-bottom:0}
+.geom-mid{left:15%;right:0;top:61%;height:0;border:0;border-top:1px solid rgba(241,240,237,.14)}
+.geom-bottom{left:15%;right:0;top:82%;height:0;border:0;border-top:1px solid rgba(241,240,237,.12)}
+.geom-foot{left:76%;top:82%;bottom:0;border:0;border-left:1px solid rgba(241,240,237,.12)}
 header{height:84px;position:absolute;z-index:3;top:0;left:0;right:0;display:flex;align-items:center;justify-content:center;padding:0 28px}
 .brand{font-family:Georgia,serif;font-size:clamp(26px,5vw,42px);letter-spacing:-2px;color:#fff}
 .menu{position:absolute;right:28px;top:28px;width:28px;height:24px;border:0;background:none;display:flex;flex-direction:column;justify-content:space-between;padding:2px;cursor:pointer}
@@ -36,7 +36,7 @@ header{height:84px;position:absolute;z-index:3;top:0;left:0;right:0;display:flex
 .social svg{width:30px;height:30px;stroke:currentColor;fill:none;stroke-width:2}
 .section{position:relative;z-index:1;padding-top:0}
 .section-title{height:66px;display:flex;align-items:center;padding:0 6%;font-size:clamp(11px,2.5vw,14px);font-weight:400;color:#a5a5a5;letter-spacing:-.5px;border-bottom:1px solid var(--line)}
-.link{min-height:64px;display:grid;grid-template-columns:44px 1fr 32px;align-items:center;padding:10px 6%;border-bottom:1px solid rgba(241,240,237,.72);color:var(--fg);text-decoration:none;font-size:clamp(14px,3.2vw,20px);line-height:1.12;font-weight:500;transition:background .2s,color .2s}
+.link{min-height:64px;display:grid;grid-template-columns:44px 1fr 32px;align-items:center;padding:10px 6%;border-bottom:1px solid rgba(241,240,237,.28);color:var(--fg);text-decoration:none;font-size:clamp(14px,3.2vw,20px);line-height:1.12;font-weight:500;transition:background .2s,color .2s}
 .link:hover,.link:focus-visible,.link.is-touch-hover{background:var(--paper);color:var(--ink);outline:none}
 .link .ico svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .arrow{justify-self:end;font-size:24px;font-weight:300;line-height:1}
