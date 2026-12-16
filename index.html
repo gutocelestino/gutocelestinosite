@@ -12,12 +12,12 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:Arial,Helvetica,sans-serif}
 .site{width:90%;max-width:900px;margin:auto;position:relative;overflow:hidden;background:var(--bg)}
-.grid{position:absolute;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(to right,transparent calc(33.333% - .5px),rgba(255,255,255,.12) calc(33.333% - .5px),rgba(255,255,255,.12) calc(33.333% + .5px),transparent calc(33.333% + .5px),transparent calc(66.666% - .5px),rgba(255,255,255,.12) calc(66.666% - .5px),rgba(255,255,255,.12) calc(66.666% + .5px),transparent calc(66.666% + .5px));}
+.grid{position:absolute;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(to right,transparent 15%,rgba(255,255,255,.14) 15%,rgba(255,255,255,.14) calc(15% + 1px),transparent calc(15% + 1px)),linear-gradient(to right,transparent 76%,rgba(255,255,255,.13) 76%,rgba(255,255,255,.13) calc(76% + 1px),transparent calc(76% + 1px)),linear-gradient(to bottom,transparent 19%,rgba(255,255,255,.13) 19%,rgba(255,255,255,.13) calc(19% + 1px),transparent calc(19% + 1px)),linear-gradient(to bottom,transparent 43%,rgba(255,255,255,.12) 43%,rgba(255,255,255,.12) calc(43% + 1px),transparent calc(43% + 1px)),linear-gradient(to bottom,transparent 72%,rgba(255,255,255,.13) 72%,rgba(255,255,255,.13) calc(72% + 1px),transparent calc(72% + 1px));}
 header{height:84px;position:absolute;z-index:3;top:0;left:0;right:0;display:flex;align-items:center;justify-content:center;padding:0 28px}
 .brand{font-family:Georgia,serif;font-size:clamp(26px,5vw,42px);letter-spacing:-2px;color:#fff}
 .menu{position:absolute;right:28px;top:28px;width:28px;height:24px;border:0;background:none;display:flex;flex-direction:column;justify-content:space-between;padding:2px;cursor:pointer}
 .menu span{height:2px;background:#fff;width:100%}
-.hero-photo{height:clamp(290px,78vw,540px);background:linear-gradient(145deg,#777 0%,#3c3c3c 38%,#111 100%);position:relative;display:flex;align-items:center;justify-content:center}
+.hero-photo{width:111.111%;margin-left:-5.555%;height:clamp(290px,78vw,540px);background:linear-gradient(145deg,#777 0%,#3c3c3c 38%,#111 100%);position:relative;display:flex;align-items:center;justify-content:center}
 .hero-photo:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,rgba(255,255,255,.22),transparent 45%),linear-gradient(0deg,#080808 0%,transparent 48%)}
 .hero-note{position:absolute;bottom:26px;left:0;right:0;text-align:center;font-size:10px;letter-spacing:3px;color:#ddd;opacity:.7}
 .intro{position:relative;z-index:1;text-align:center;padding:0 26px 38px;margin-top:-120px}
@@ -27,11 +27,12 @@ header{height:84px;position:absolute;z-index:3;top:0;left:0;right:0;display:flex
 .social{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .social a{height:70px;display:flex;align-items:center;justify-content:center;color:var(--fg);text-decoration:none}
 .social a+a{border-left:1px solid var(--line)}
+.social a:hover,.social a:focus-visible,.social a:active{background:var(--paper);color:var(--ink);outline:none;transition:background .18s,color .18s}
 .social svg{width:30px;height:30px;stroke:currentColor;fill:none;stroke-width:2}
 .section{position:relative;z-index:1;padding-top:0}
 .section-title{height:66px;display:flex;align-items:center;padding:0 6%;font-size:clamp(11px,2.5vw,14px);font-weight:400;color:#a5a5a5;letter-spacing:-.5px;border-bottom:1px solid var(--line)}
 .link{min-height:64px;display:grid;grid-template-columns:44px 1fr 32px;align-items:center;padding:10px 6%;border-bottom:1px solid rgba(241,240,237,.72);color:var(--fg);text-decoration:none;font-size:clamp(14px,3.2vw,20px);line-height:1.12;font-weight:500;transition:background .2s,color .2s}
-.link:hover,.link:focus-visible{background:var(--paper);color:var(--ink);outline:none}
+.link:hover,.link:focus-visible,.link:active{background:var(--paper);color:var(--ink);outline:none}
 .link .ico svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .arrow{justify-self:end;font-size:24px;font-weight:300;line-height:1}
 footer{position:relative;z-index:1;padding:70px 6% 50px;color:#999;font-size:clamp(13px,3vw,20px);text-transform:uppercase;letter-spacing:.3px}
@@ -51,7 +52,7 @@ footer{position:relative;z-index:1;padding:70px 6% 50px;color:#999;font-size:cla
 </section>
 <nav class="social" aria-label="Redes sociais">
 <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/></svg></a>
-<a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></svg></a>
+<a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M14 3v11.2a4.2 4.2 0 1 1-3.8-4.18"/><path d="M14 3c.5 3 2.4 4.8 5.5 5.1"/></svg></a>
 </nav>
 <div id="links">
 <section class="section"><div class="section-title">SOBRE MIM</div><a class="link" href="#sobre"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2z"/></svg></span><span>CONHEÇA MINHA HISTÓRIA</span><span class="arrow">→</span></a></section>
