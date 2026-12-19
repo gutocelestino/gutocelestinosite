@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="Guto Celestino — barbeiro visagista. Uma abordagem personalizada para cabelo, barba e imagem masculina.">
+<title>Guto Celestino | Visagismo Masculino</title>
+<style>
+:root{--bg:#080808;--fg:#f1f0ed;--muted:#a4a4a4;--line:#333;--paper:#f1f0ed;--ink:#080808}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit}
+.wrap{width:min(100%,1120px);margin:auto}
+header{height:76px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.logo{font-size:13px;letter-spacing:2px;font-weight:600;text-decoration:none}
+nav{display:flex;gap:27px;align-items:center}
+nav a{font-size:11px;letter-spacing:1px;text-decoration:none;color:#c4c4c4}
+nav a:hover{color:#fff}
+.menu{display:none}
+.hero{min-height:680px;display:grid;grid-template-columns:1.02fr .98fr;border-bottom:1px solid var(--line)}
+.hero-copy{padding:110px 8% 90px 12%;display:flex;flex-direction:column;justify-content:center}
+.eyebrow{font-size:10px;letter-spacing:3px;color:#aaa;margin:0 0 28px;text-transform:uppercase}
+h1{font-size:clamp(52px,7.3vw,94px);line-height:.88;letter-spacing:-5px;font-weight:600;margin:0 0 28px}
+h1 span{display:block;font-size:.58em;letter-spacing:-2px;font-weight:400;margin-top:13px}
+.lead{max-width:420px;color:#c4c4c4;font-size:16px;line-height:1.65;margin:0 0 34px}
+.cta{display:inline-flex;align-items:center;justify-content:space-between;gap:34px;max-width:245px;padding:17px 19px;border:1px solid #eee;text-decoration:none;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;transition:.2s}
+.cta:hover{background:#f1f0ed;color:#080808}
+.cta b{font-size:18px;font-weight:400}
+.hero-image{min-height:680px;background:url("../assets/IMG_4565.PNG") center 30%/cover no-repeat;position:relative}
+.hero-image:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#08080822,transparent 35%),linear-gradient(0deg,#08080844,transparent 50%)}
+.intro{padding:105px 12%;display:grid;grid-template-columns:.75fr 1.25fr;gap:8%;border-bottom:1px solid var(--line)}
+.kicker{font-size:10px;letter-spacing:2.5px;color:#999;text-transform:uppercase}
+h2{font-size:clamp(32px,4.4vw,54px);line-height:1;letter-spacing:-2px;font-weight:500;margin:18px 0 0}
+.intro p{font-size:17px;line-height:1.8;color:#c5c5c5;margin:0;max-width:650px}
+.intro p+p{margin-top:18px}
+.method{padding:100px 7% 110px;border-bottom:1px solid var(--line)}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:52px}
+.section-head h2{max-width:520px}
+.section-head p{max-width:310px;color:#aaa;font-size:13px;line-height:1.7;margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.step{padding:27px 25px 18px 0;border-bottom:1px solid var(--line)}
+.step+.step{padding-left:25px;border-left:1px solid var(--line)}
+.num{font-size:11px;color:#858585;letter-spacing:1px}
+.step h3{font-size:20px;font-weight:500;margin:34px 0 12px}
+.step p{font-size:13px;line-height:1.75;color:#aaa;max-width:290px;margin:0}
+.statement{padding:115px 12%;background:#f1f0ed;color:#080808;text-align:center}
+.statement .kicker{color:#666}
+.statement h2{font-size:clamp(36px,6vw,70px);max-width:850px;margin:25px auto 22px;line-height:.98;letter-spacing:-3px}
+.statement p{max-width:550px;margin:0 auto;color:#555;font-size:14px;line-height:1.75}
+.services{padding:100px 7%;border-bottom:1px solid var(--line)}
+.service-list{margin-top:45px;border-top:1px solid var(--line)}
+.service{display:grid;grid-template-columns:60px 1fr 30px;gap:20px;align-items:center;padding:25px 0;border-bottom:1px solid var(--line)}
+.service .num{align-self:start;padding-top:5px}
+.service h3{font-size:19px;font-weight:500;margin:0 0 7px}
+.service p{font-size:13px;color:#aaa;line-height:1.6;margin:0;max-width:650px}
+.service .arrow{font-size:22px;color:#aaa}
+.about{padding:100px 12%;display:grid;grid-template-columns:1fr 1fr;gap:10%;border-bottom:1px solid var(--line)}
+.about h2{margin-top:18px}
+.about p{font-size:15px;line-height:1.85;color:#bdbdbd;margin:0}
+.about .note{margin-top:20px;color:#777;font-size:11px;letter-spacing:1px;text-transform:uppercase}
+.contact{padding:110px 8%;text-align:center}
+.contact h2{font-size:clamp(40px,6vw,72px);max-width:760px;margin:20px auto}
+.contact p{color:#aaa;font-size:14px;line-height:1.7;margin:0 auto 30px;max-width:470px}
+.contact .cta{margin:auto}
+footer{padding:25px 7%;display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);font-size:10px;letter-spacing:1px;color:#888;text-transform:uppercase}
+@media(max-width:760px){
+ header{height:66px;padding:0 6%}nav{gap:13px}nav a{font-size:9px;letter-spacing:.5px}
+ .hero{grid-template-columns:1fr;min-height:0}.hero-copy{padding:95px 8% 65px}.hero-image{min-height:440px;background-position:center 28%}
+ h1{font-size:clamp(58px,14vw,88px);letter-spacing:-4px}
+ .intro{padding:75px 8%;grid-template-columns:1fr;gap:28px}.intro p{font-size:15px}
+ .method,.services{padding:75px 8%}.section-head{display:block;margin-bottom:35px}.section-head p{margin-top:20px}
+ .steps{grid-template-columns:1fr}.step,.step+.step{padding:22px 0;border-left:0}.step h3{margin:18px 0 8px}
+ .statement{padding:85px 8%}.statement h2{letter-spacing:-2px}
+ .about{padding:75px 8%;grid-template-columns:1fr;gap:25px}
+ .contact{padding:85px 8%}
+ footer{padding:22px 6%;flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header>
+<a class="logo" href="#top">GUTO CELESTINO</a>
+<nav aria-label="Navegação principal">
+<a href="#visagismo">VISAGISMO</a>
+<a href="#metodo">MÉTODO</a>
+<a href="#servicos">ATENDIMENTO</a>
+</nav>
+</header>
+<section class="hero" id="top">
+<div class="hero-copy">
+<p class="eyebrow">Imagem • Identidade • Presença</p>
+<h1>GUTO<br>CELESTINO<span>BARBEIRO VISAGISTA</span></h1>
+<p class="lead">Seu visual comunica antes mesmo de você dizer qualquer palavra. O visagismo é o caminho para alinhar sua imagem com quem você é e como deseja ser percebido.</p>
+<a class="cta" href="https://wa.me/5511943710142?text=Ol%C3%A1%2C%20Guto!%20Quero%20saber%20mais%20sobre%20o%20atendimento%20de%20visagismo." target="_blank" rel="noopener">CONVERSAR COM GUTO <b>↗</b></a>
+</div>
+<div class="hero-image" role="img" aria-label="Retrato de Guto Celestino"></div>
+</section>
+<section class="intro" id="visagismo">
+<div><span class="kicker">01 / O conceito</span><h2>Não é só sobre cabelo. É sobre identidade.</h2></div>
+<div>
+<p>O visagismo masculino considera características, estilo de vida e objetivos para construir uma imagem coerente com a personalidade de cada homem.</p>
+<p>Não existe um único visual ideal. Existe o visual que faz sentido para você — e um atendimento que começa entendendo isso.</p>
+</div>
+</section>
+<section class="method" id="metodo">
+<div class="section-head"><div><span class="kicker">02 / Como funciona</span><h2>Um olhar mais atento. Uma escolha com intenção.</h2></div><p>O atendimento começa pela conversa e pela observação. Cada decisão é pensada em conjunto, respeitando suas características e sua rotina.</p></div>
+<div class="steps">
+<article class="step"><span class="num">01 — CONVERSA</span><h3>Entender você</h3><p>Alinhamos suas referências, preferências, rotina e o que você deseja transmitir com sua imagem.</p></article>
+<article class="step"><span class="num">02 — ANÁLISE</span><h3>Observar os detalhes</h3><p>Consideramos formato do rosto, cabelo, barba, proporções e características individuais.</p></article>
+<article class="step"><span class="num">03 — DIREÇÃO</span><h3>Definir o caminho</h3><p>Construímos uma proposta de visual possível de manter e coerente com sua identidade.</p></article>
+</div>
+</section>
+<section class="statement">
+<span class="kicker">Imagem com intenção</span>
+<h2>Seu estilo não precisa seguir um padrão. Precisa representar você.</h2>
+<p>O objetivo não é transformar você em outra pessoa. É encontrar escolhas que valorizem suas características e expressem sua personalidade.</p>
+</section>
+<section class="services" id="servicos">
+<span class="kicker">03 / Atendimento</span><h2>Cuidado e direção para sua imagem.</h2>
+<div class="service-list">
+<div class="service"><span class="num">01</span><div><h3>Corte masculino</h3><p>Um corte pensado para suas características, seu estilo e a manutenção no dia a dia.</p></div><span class="arrow">↗</span></div>
+<div class="service"><span class="num">02</span><div><h3>Barba</h3><p>Desenho e acabamento alinhados à harmonia do rosto e ao resultado que você procura.</p></div><span class="arrow">↗</span></div>
+<div class="service"><span class="num">03</span><div><h3>Visagismo masculino</h3><p>Uma conversa e análise individual para orientar escolhas de cabelo, barba e imagem pessoal.</p></div><span class="arrow">↗</span></div>
+</div>
+</section>
+<section class="about">
+<div><span class="kicker">04 / Sobre</span><h2>Guto Celestino</h2><p class="note">Barbeiro visagista</p></div>
+<div><p>Acredito que um bom atendimento começa ouvindo. Meu trabalho é entender o que cada cliente busca e transformar essa conversa em escolhas que façam sentido para sua imagem, sua rotina e sua personalidade.</p></div>
+</section>
+<section class="contact">
+<span class="kicker">05 / Próximo passo</span>
+<h2>Vamos conversar sobre sua imagem?</h2>
+<p>Me conte o que você procura. Vamos entender juntos qual atendimento faz mais sentido para você.</p>
+<a class="cta" href="https://wa.me/5511943710142?text=Ol%C3%A1%2C%20Guto!%20Quero%20conversar%20sobre%20meu%20visual." target="_blank" rel="noopener">CHAMAR NO WHATSAPP <b>↗</b></a>
+</section>
+<footer><span>GUTO CELESTINO · BARBEIRO VISAGISTA</span><span>SÃO BERNARDO DO CAMPO · SP</span></footer>
+</main>
+</body>
+</html>
