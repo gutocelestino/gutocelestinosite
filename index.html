@@ -38,7 +38,15 @@ header{height:84px;position:absolute;z-index:3;top:0;left:0;right:0;display:flex
 .arrow{justify-self:end;font-size:24px;font-weight:300;line-height:1}
 footer{position:relative;z-index:1;padding:70px 6% 50px;color:#999;font-size:clamp(13px,3vw,20px);text-transform:uppercase;letter-spacing:.3px}
 @media(min-width:700px){.intro{min-height:780px;padding-bottom:102px;background-position:center 28%}.link{min-height:68px}.section-title{height:58px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@keyframes photoReveal{from{opacity:1}to{opacity:0}}
+@keyframes textReveal{from{opacity:0;transform:translateY(-48px)}to{opacity:1;transform:translateY(-70px)}}
+@keyframes riseReveal{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(-48px)}}
+@keyframes linksReveal{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.intro::after{content:"";position:absolute;inset:0;background:#080808;z-index:0;pointer-events:none;animation:photoReveal 1.25s ease-out .08s both}
+.title-block{animation:textReveal .85s cubic-bezier(.2,.7,.2,1) .35s both}
+.social{animation:riseReveal .8s cubic-bezier(.2,.7,.2,1) .7s both}
+#links{animation:linksReveal .85s ease-out .9s both}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
